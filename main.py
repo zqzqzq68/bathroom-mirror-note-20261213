@@ -6,6 +6,7 @@ actually stick on the mirror for a partner to find in the morning.
 
 import os
 
+# One line only, well inside the 140-character gate.
 NOTE = (
     "Morning, love. You + toothpaste foam = still the cutest thing "
     "in this bathroom. Coffee's on; go be brilliant, I'll do the dishes."
